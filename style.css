@@ -1,0 +1,198 @@
+body {
+    margin: 0;
+    font-family: Arial;
+    background: #0f127a;
+    color: white;
+    display: rtl;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px 40px;
+    background: #111827;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin: 0 10px;
+}
+
+nav a:hover {
+    color: #00ffff;
+}
+
+.hero {
+    text-align: center;
+    background: linear-gradient(135deg, #1e3a8a, #7c3aed);
+    padding: 100px 2px;
+}
+
+.btn {
+    display: inline-block;
+    padding: 10px 20px;
+    background: #6d28d9;
+    color: white;
+    border-radius: 6px;
+    text-decoration: none;
+    margin-top: 10px;
+}
+
+.btn:hover {
+    background: #9333ea;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 9px;
+    width: 200px;
+    text-align: center;
+}
+
+.product {
+    background: #1f2937;
+    padding: 20px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+header .logoimg {
+    width: 150px;
+    height: 150x;
+    overflow: hidden;
+    border-radius: 50%;
+    border: 3px solid #00ffcc;
+    box-shadow: 0 0 14px #00ffcc;
+}
+
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    font-family: Arial, sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    color: white;
+}
+
+.logo strong {
+    color: #00ffcc;
+}
+
+.logo-icon {
+    width: 40px;
+    height: 40px;
+    background: linear-gradient(135deg, #00ffcc, #0066ff);
+    clip-path: polygon(50%, 0%, 61%, 35%, 98%, 35%, 68%, 57%, 79%, 91%, 50%, 70%, 21%, 91%, 32%, 57%, 2%, 35%, 39%, 35%);
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        box-shadow: 0 0 10px #00ffcc, 0 0 20px #00ffcc;
+    }
+
+    to {
+        box-shadow: 0 0 20px #00ffcc, 0 0 40px #00ffcc;
+    }
+}
+
+.page {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+
+
+h2 {
+    text-align: center;
+}
+
+.products {
+    padding: 50px;
+    text-align: center;
+}
+
+.product-grid {
+    display: flex;
+    grid-template-columns: repeat(2, 1fr);
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 30px;
+    margin-top: 30px;
+}
+
+.product-card {
+    background-color: var(--gray);
+    padding: 20px solid #ddd;
+    border-radius: 10px;
+    width: 300px;
+    height: 200px;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 10px;
+    text-align: grid;
+
+}
+
+.product-card img {
+    width: 75%;
+    border-radius: 10px;
+    width: 250px;
+    height: 175px;
+    object-fit: cover;
+
+}
+
+.product-card a {
+    display: inline-block;
+    margin-top: 10px;
+    color: white;
+    font-weight: bold;
+}
+
+
+footer {
+    margin: fixed;
+    bottom: 0;
+    left: 0;
+    width: 100%;
+    text-align: center;
+    background: #111827;
+    margin-top: 4px;
+    padding: 20px;
+}
+
+ul {
+    display: flex;
+    align-items: center;
+    list-style-type: disc;
+    list-style-position: inside;
+    padding-left: 0px;
+    margin-left: 0;
+    margin: 20px 0;
+
+}
+
+ul li {
+    display: flex;
+    align-items: center;
+    font-size: 1.1em;
+    margin-bottom: 10px;
+}
+
+p {
+    margin-bottom: 10px;
+    line-height: 1.8;
+
+}
